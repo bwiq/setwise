@@ -1,0 +1,223 @@
+/* Layout for the app shell and its panels. Mobile-first: one column,
+   widening to a card grid only when there's room. */
+
+.app {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1.25rem 1rem 3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* --- Header --- */
+
+.header h1 {
+  font-size: 1.75rem;
+  letter-spacing: -0.02em;
+}
+
+.tagline {
+  margin: 0.35rem 0 0;
+  color: var(--text-muted);
+}
+
+/* --- Panels --- */
+
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem;
+}
+
+.panel h2 {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: var(--text-muted);
+  margin-bottom: 0.85rem;
+}
+
+.empty {
+  margin: 0;
+  color: var(--text-muted);
+}
+
+.muted {
+  color: var(--text-muted);
+}
+
+/* --- Warnings --- */
+
+.warnings {
+  border-color: var(--warn);
+}
+
+.warnings h2 {
+  color: var(--warn);
+}
+
+.warnings li {
+  padding: 0.2rem 0;
+  color: var(--text-muted);
+}
+
+/* --- Conflicts --- */
+
+.conflict {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.conflict:last-child {
+  border-bottom: none;
+}
+
+.vs {
+  color: var(--clash);
+  font-weight: 600;
+}
+
+.overlap {
+  flex-shrink: 0;
+  font-variant-numeric: tabular-nums;
+  font-size: 0.85rem;
+  color: var(--clash);
+  background: rgba(255, 92, 122, 0.12);
+  border-radius: 999px;
+  padding: 0.1rem 0.6rem;
+}
+
+/* --- Schedules --- */
+
+.card-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--gap);
+}
+
+@media (min-width: 640px) {
+  .card-grid {
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  }
+}
+
+.card {
+  background: var(--surface-raised);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.85rem;
+}
+
+.card-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.6rem;
+}
+
+.card-header h3 {
+  font-size: 1.05rem;
+}
+
+.score {
+  font-size: 0.75rem;
+  color: var(--accent);
+  background: var(--accent-soft);
+  border-radius: 999px;
+  padding: 0.1rem 0.55rem;
+  white-space: nowrap;
+}
+
+.set {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0 0.6rem;
+  padding: 0.4rem 0;
+  border-top: 1px solid var(--border);
+}
+
+.set-time {
+  font-variant-numeric: tabular-nums;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.set-artist {
+  font-weight: 600;
+}
+
+.set-stage {
+  grid-column: 2;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+/* --- Split map --- */
+
+.split-row {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: start;
+  gap: 0.6rem;
+  padding: 0.5rem 0 0.5rem 0.6rem;
+  border-left: 3px solid transparent;
+  border-bottom: 1px solid var(--border);
+}
+
+.split-row:last-child {
+  border-bottom: none;
+}
+
+.split-row.is-split {
+  border-left-color: var(--clash);
+}
+
+.split-time {
+  font-variant-numeric: tabular-nums;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+.split-groups {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.75rem;
+}
+
+.group-stage {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+.group.is-roaming .group-people {
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+.split-badge {
+  font-size: 0.65rem;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.is-split .split-badge {
+  color: var(--clash);
+}
+
+/* --- Footer --- */
+
+.footer {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  text-align: center;
+}

@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm -v)",
+      "Bash(python3 -V)",
+      "Bash(git --version)",
+      "mcp__claude_ai_Google_Drive__search_files",
+      "mcp__claude_ai_Notion__notion-search",
+      "Bash(mdfind -name \"Clasher\")",
+      "Bash(mdfind \"Conflict Clasher\")",
+      "Bash(npm install *)",
+      "Bash(node -e \"const p=n=>require\\('./node_modules/'+n+'/package.json'\\).version; console.log\\('vite',p\\('vite'\\)\\); console.log\\('react',p\\('react'\\)\\); console.log\\('typescript',p\\('typescript'\\)\\); console.log\\('plugin-react',p\\('@vitejs/plugin-react'\\)\\)\")",
+      "Bash(curl -sf -o /dev/null http://localhost:5173/)",
+      "Bash(break)",
+      "Bash(curl -s -o /dev/null -w \"status=%{http_code}\\\\n\" http://localhost:5173/)",
+      "Bash(npm run *)",
+      "Bash(git rm *)",
+      "Bash(git add *)",
+      "Bash(git commit *)"
+    ]
+  }
+}
