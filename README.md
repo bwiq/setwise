@@ -1,6 +1,6 @@
 # Conflict Clasher 🔊
 
-**Never miss a must-see set again.** Conflict Clasher is a Python tool that takes a festival lineup, your crew's artist preferences, and stage walk times — then detects schedule conflicts, builds an optimized personal schedule for every member of your crew, and maps out where the group splits and reconverges throughout the night.
+**Never miss a must-see set again.** Conflict Clasher is a TypeScript web app that takes a festival lineup, your crew's artist preferences, and stage walk times — then detects schedule conflicts, builds an optimized personal schedule for every member of your crew, and maps out where the group splits and reconverges throughout the night.
 
 Built by a bass music fan who got tired of choosing between Of The Trees and Subtronics at 10 PM.
 
@@ -80,10 +80,9 @@ Brute force is fine for realistic inputs (under ~20 rated sets per person). If y
 
 ## Roadmap
 
-- [x] Web UI so the crew can enter preferences from their phones — built in
-      React/TypeScript rather than Streamlit, so it deploys as a free static
-      site with no backend. Currently reads baked-in JSON; in-browser editing
-      is the next step.
+- [x] Web UI so the crew can enter preferences from their phones — React and
+      TypeScript, so it deploys as a free static site with no backend.
+      Currently reads baked-in JSON; in-browser editing is the next step.
 - [ ] Lineup import from Clashfinder
 - [ ] "Togetherness" scoring — bonus points for sets the whole crew attends
 - [ ] Multi-day festival support
