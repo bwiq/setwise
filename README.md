@@ -1,6 +1,6 @@
-# Conflict Clasher 🔊
+# Setwise 🔊
 
-**Never miss a must-see set again.** Conflict Clasher is a TypeScript web app that takes a festival lineup, your crew's artist preferences, and stage walk times — then detects schedule conflicts, builds an optimized personal schedule for every member of your crew, and maps out where the group splits and reconverges throughout the night.
+**Never miss a must-see set again.** Setwise is a TypeScript web app that takes a festival lineup, your crew's artist preferences, and stage walk times — then detects schedule conflicts, builds an optimized personal schedule for every member of your crew, and maps out where the group splits and reconverges throughout the night.
 
 Built by a bass music fan who got tired of choosing between Of The Trees and Subtronics at 10 PM.
 

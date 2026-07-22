@@ -1,5 +1,5 @@
 /**
- * Shared domain types for Conflict Clasher.
+ * Shared domain types for Setwise.
  *
  * Everything in `src/lib` is pure TypeScript — no React, no DOM — so the
  * scheduling logic can be reasoned about (and later tested) on its own.
