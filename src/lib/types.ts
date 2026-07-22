@@ -9,7 +9,7 @@ export type Stage = string
 export type PersonName = string
 export type ArtistName = string
 
-/** One entry in `lineup.json`, exactly as authored — times are raw "HH:MM". */
+/** One entry in a festival's lineup, exactly as authored — times are raw "HH:MM". */
 export interface RawSet {
   artist: ArtistName
   stage: Stage
@@ -75,4 +75,82 @@ export interface SplitMapRow {
   groups: SplitMapEntry[]
   /** True when the crew is spread across more than one stage. */
   isSplit: boolean
+}
+
+/**
+ * How much of a festival's data is real.
+ *
+ * The resolver happily optimizes made-up set times, so the honest thing is to
+ * carry the provenance alongside the data and say so in the UI. Planning a
+ * night around invented times is worse than having no plan at all.
+ */
+export type DataStatus =
+  /** Lineup and set times are the published, official ones. */
+  | 'confirmed'
+  /** Real artists on the bill, but set times are guesses until the schedule drops. */
+  | 'lineup-only'
+  /** Entirely illustrative — a sample festival, not a real one. */
+  | 'sample'
+
+/**
+ * One day of a festival: the unit the resolver actually works on.
+ *
+ * Conflicts, schedules and the split map are only meaningful *within* a single
+ * day — you cannot skip from a Friday set to a Saturday one — so a day is the
+ * thing you select and the thing the engine is handed.
+ */
+export interface FestivalDay {
+  /** Unique within its festival, e.g. `"fri"`. */
+  id: string
+  /** Shown on the day card, e.g. `"Friday"`. */
+  label: string
+  /** ISO date, e.g. `"2026-11-13"`. */
+  date: string
+  /** That day's sets, in any order — they get sorted on normalization. */
+  lineup: RawSet[]
+  /**
+   * Who is playing this day, for festivals that have announced a daily lineup
+   * but not a schedule.
+   *
+   * Nothing can be resolved from a roster — there are no times to clash — so
+   * it exists purely to be displayed until real set times land in `lineup`.
+   */
+  roster?: ArtistName[]
+}
+
+/**
+ * Everything needed to plan one festival, as authored in
+ * `src/data/festivals/<slug>.json`.
+ *
+ * Walk times and crew ratings live at the festival level because they hold for
+ * the whole weekend: the map doesn't change overnight, and rating an artist a 5
+ * means the same thing whichever day they play.
+ */
+export interface Festival {
+  /** Slug, unique across the registry, e.g. `"edc-orlando-2026"`. */
+  id: string
+  name: string
+  year: number
+  /** Venue and city, e.g. `"Tinker Field — Orlando, FL"`. */
+  location: string
+  /** Human-readable run of dates, e.g. `"November 13–15, 2026"`. */
+  dateRange: string
+  /** One line of flavour for the picker card. */
+  blurb: string
+  /** Emoji shown on the picker card. */
+  emoji: string
+  dataStatus: DataStatus
+  /** Where the data came from, and what is still missing. Always shown. */
+  dataNote: string
+  /** Every stage on site, including any with no sets authored yet. */
+  stages: Stage[]
+  walkTimes: WalkTimes
+  crewPrefs: CrewPrefs
+  days: FestivalDay[]
+}
+
+/** A festival plus the day of it being planned — the app's whole navigation state. */
+export interface FestivalSelection {
+  festival: Festival
+  day: FestivalDay
 }

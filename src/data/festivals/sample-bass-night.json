@@ -1,0 +1,67 @@
+{
+  "id": "sample-bass-night",
+  "name": "Sample Bass Night",
+  "year": 2026,
+  "location": "Somewhere with a good sound system",
+  "dateRange": "Any Saturday",
+  "blurb": "The original demo data — a single night of wompy nonsense to poke at.",
+  "emoji": "🔊",
+  "dataStatus": "sample",
+  "dataNote": "Invented lineup and set times. This festival is not real — it exists so you can see the resolver work before your own lineup drops.",
+  "stages": ["Tripolee", "Ranch Arena", "The Observatory", "The Grove"],
+  "walkTimes": {
+    "Tripolee": {
+      "Ranch Arena": 12,
+      "The Observatory": 8,
+      "The Grove": 15
+    },
+    "Ranch Arena": {
+      "The Observatory": 18,
+      "The Grove": 10
+    },
+    "The Observatory": {
+      "The Grove": 12
+    }
+  },
+  "crewPrefs": {
+    "Liam": {
+      "Jade Cicada": 4,
+      "Of The Trees": 5,
+      "Subtronics": 3,
+      "Detox Unit": 2,
+      "CharlestheFirst": 4,
+      "Tipper": 5
+    },
+    "Maya": {
+      "Ternion Sound": 4,
+      "Of The Trees": 3,
+      "Subtronics": 5,
+      "Ganja White Night": 5,
+      "Tipper": 4
+    },
+    "Tyler": {
+      "Jade Cicada": 3,
+      "Ternion Sound": 5,
+      "Detox Unit": 5,
+      "CharlestheFirst": 2,
+      "Ganja White Night": 4
+    }
+  },
+  "days": [
+    {
+      "id": "night",
+      "label": "The Night",
+      "date": "2026-10-31",
+      "lineup": [
+        { "artist": "Jade Cicada", "stage": "The Observatory", "start": "20:30", "end": "21:45" },
+        { "artist": "Ternion Sound", "stage": "The Grove", "start": "21:00", "end": "22:00" },
+        { "artist": "Of The Trees", "stage": "Tripolee", "start": "22:00", "end": "23:15" },
+        { "artist": "Subtronics", "stage": "Ranch Arena", "start": "22:30", "end": "23:45" },
+        { "artist": "Detox Unit", "stage": "The Grove", "start": "23:00", "end": "00:00" },
+        { "artist": "CharlestheFirst", "stage": "The Observatory", "start": "23:30", "end": "00:30" },
+        { "artist": "Ganja White Night", "stage": "Ranch Arena", "start": "00:00", "end": "01:15" },
+        { "artist": "Tipper", "stage": "Tripolee", "start": "00:45", "end": "02:00" }
+      ]
+    }
+  ]
+}

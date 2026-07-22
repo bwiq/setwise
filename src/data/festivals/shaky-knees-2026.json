@@ -1,0 +1,148 @@
+{
+  "id": "shaky-knees-2026",
+  "name": "Shaky Knees",
+  "year": 2026,
+  "location": "Piedmont Park — Atlanta, GA",
+  "dateRange": "September 18–20, 2026",
+  "blurb": "Three days of rock in Piedmont Park. The Strokes, Twenty One Pilots and Gorillaz close it out.",
+  "emoji": "🎸",
+  "dataStatus": "confirmed",
+  "dataNote": "Lineup, stages and set times are the official schedule published by the festival on 2026-06-16. Times are subject to change — re-check shakykneesfestival.com/schedule closer to the weekend. Walk times between stages are estimates, not official.",
+  "stages": ["Peachtree", "Piedmont", "Ponce de Leon", "Criminal Records"],
+  "walkTimes": {
+    "Peachtree": {
+      "Piedmont": 12,
+      "Ponce de Leon": 15,
+      "Criminal Records": 10
+    },
+    "Piedmont": {
+      "Ponce de Leon": 8,
+      "Criminal Records": 14
+    },
+    "Ponce de Leon": {
+      "Criminal Records": 12
+    }
+  },
+  "crewPrefs": {
+    "Liam": {
+      "Turnstile": 5,
+      "The Strokes": 4,
+      "Fontaines D.C.": 4,
+      "Geese": 3,
+      "The Prodigy": 5,
+      "Pierce The Veil": 3,
+      "Pavement": 4,
+      "Blood Orange": 3,
+      "Knocked Loose": 5,
+      "Gorillaz": 5,
+      "LCD Soundsystem": 4,
+      "Wu-Tang Clan": 4
+    },
+    "Maya": {
+      "Ben Howard": 4,
+      "Fontaines D.C.": 5,
+      "Alice Phoebe Lou": 4,
+      "Danny Elfman": 3,
+      "Blood Orange": 5,
+      "Sir Chloe": 4,
+      "Peach Pit": 3,
+      "Twenty One Pilots": 4,
+      "Modest Mouse": 5,
+      "Gorillaz": 5,
+      "Santigold": 4,
+      "Violet Grohl": 3
+    },
+    "Tyler": {
+      "Hot Mulligan": 5,
+      "Cartel": 4,
+      "Turnstile": 4,
+      "GoldFord": 2,
+      "Jimmy Eat World": 5,
+      "Taking Back Sunday": 5,
+      "Pierce The Veil": 4,
+      "The Prodigy": 3,
+      "Coheed and Cambria": 5,
+      "Knocked Loose": 4,
+      "American Hi-Fi": 3,
+      "Bone Thugs-N-Harmony": 3
+    }
+  },
+  "days": [
+    {
+      "id": "fri",
+      "label": "Friday",
+      "date": "2026-09-18",
+      "lineup": [
+        { "artist": "Ben Howard", "stage": "Piedmont", "start": "16:30", "end": "17:30" },
+        { "artist": "Cartel", "stage": "Ponce de Leon", "start": "16:30", "end": "17:30" },
+        { "artist": "Hot Mulligan", "stage": "Peachtree", "start": "17:30", "end": "18:30" },
+        { "artist": "GoldFord", "stage": "Criminal Records", "start": "17:30", "end": "18:30" },
+        { "artist": "Geese", "stage": "Piedmont", "start": "18:30", "end": "19:30" },
+        { "artist": "Snow Strippers", "stage": "Ponce de Leon", "start": "18:30", "end": "19:20" },
+        { "artist": "Turnstile", "stage": "Peachtree", "start": "19:30", "end": "20:30" },
+        { "artist": "Alice Phoebe Lou", "stage": "Criminal Records", "start": "19:30", "end": "20:30" },
+        { "artist": "Fontaines D.C.", "stage": "Piedmont", "start": "20:30", "end": "21:30" },
+        { "artist": "Danny Elfman", "stage": "Ponce de Leon", "start": "20:30", "end": "21:30" },
+        { "artist": "The Strokes", "stage": "Peachtree", "start": "21:30", "end": "23:00" }
+      ]
+    },
+    {
+      "id": "sat",
+      "label": "Saturday",
+      "date": "2026-09-19",
+      "lineup": [
+        { "artist": "Songs For Kids", "stage": "Peachtree", "start": "11:45", "end": "12:15" },
+        { "artist": "Old Mervs", "stage": "Piedmont", "start": "12:00", "end": "12:45" },
+        { "artist": "Sophie's Body", "stage": "Ponce de Leon", "start": "12:00", "end": "12:45" },
+        { "artist": "The Inspector Cluzo", "stage": "Peachtree", "start": "12:45", "end": "13:30" },
+        { "artist": "Hotel Fiction", "stage": "Criminal Records", "start": "12:45", "end": "13:30" },
+        { "artist": "Villanelle", "stage": "Piedmont", "start": "13:30", "end": "14:15" },
+        { "artist": "Fat, Evil Children", "stage": "Ponce de Leon", "start": "13:30", "end": "14:15" },
+        { "artist": "Elio Mei", "stage": "Peachtree", "start": "14:15", "end": "15:00" },
+        { "artist": "Rum Jungle", "stage": "Criminal Records", "start": "14:15", "end": "15:00" },
+        { "artist": "Sir Chloe", "stage": "Piedmont", "start": "15:00", "end": "15:45" },
+        { "artist": "Rehash", "stage": "Ponce de Leon", "start": "15:00", "end": "15:45" },
+        { "artist": "The Rapture", "stage": "Peachtree", "start": "15:45", "end": "16:30" },
+        { "artist": "Geordie Greep", "stage": "Criminal Records", "start": "15:45", "end": "16:30" },
+        { "artist": "Minus The Bear", "stage": "Piedmont", "start": "16:30", "end": "17:30" },
+        { "artist": "Peach Pit", "stage": "Ponce de Leon", "start": "16:30", "end": "17:30" },
+        { "artist": "Jimmy Eat World", "stage": "Peachtree", "start": "17:30", "end": "18:30" },
+        { "artist": "Congress The Band", "stage": "Criminal Records", "start": "17:30", "end": "18:30" },
+        { "artist": "Blood Orange", "stage": "Piedmont", "start": "18:30", "end": "19:30" },
+        { "artist": "Taking Back Sunday", "stage": "Ponce de Leon", "start": "18:30", "end": "19:30" },
+        { "artist": "Pierce The Veil", "stage": "Peachtree", "start": "19:30", "end": "20:30" },
+        { "artist": "Psychedelic Porn Crumpets", "stage": "Criminal Records", "start": "19:30", "end": "20:30" },
+        { "artist": "The Prodigy", "stage": "Piedmont", "start": "20:30", "end": "21:30" },
+        { "artist": "Pavement", "stage": "Ponce de Leon", "start": "20:30", "end": "21:30" },
+        { "artist": "Twenty One Pilots", "stage": "Peachtree", "start": "21:30", "end": "23:00" }
+      ]
+    },
+    {
+      "id": "sun",
+      "label": "Sunday",
+      "date": "2026-09-20",
+      "lineup": [
+        { "artist": "Songs For Kids", "stage": "Peachtree", "start": "11:45", "end": "12:15" },
+        { "artist": "Garbagebarbie", "stage": "Piedmont", "start": "12:15", "end": "13:00" },
+        { "artist": "Showing Teeth", "stage": "Ponce de Leon", "start": "12:15", "end": "13:00" },
+        { "artist": "Cardinals", "stage": "Peachtree", "start": "13:00", "end": "13:45" },
+        { "artist": "Porch Light", "stage": "Criminal Records", "start": "13:00", "end": "13:45" },
+        { "artist": "Violet Grohl", "stage": "Piedmont", "start": "13:45", "end": "14:45" },
+        { "artist": "The Two Lips", "stage": "Ponce de Leon", "start": "13:45", "end": "14:45" },
+        { "artist": "Coheed and Cambria", "stage": "Peachtree", "start": "14:45", "end": "15:45" },
+        { "artist": "Big Special", "stage": "Criminal Records", "start": "14:45", "end": "15:45" },
+        { "artist": "Jet", "stage": "Piedmont", "start": "15:45", "end": "16:45" },
+        { "artist": "OK Go", "stage": "Ponce de Leon", "start": "15:45", "end": "16:45" },
+        { "artist": "Santigold", "stage": "Peachtree", "start": "16:45", "end": "17:45" },
+        { "artist": "American Hi-Fi", "stage": "Criminal Records", "start": "16:45", "end": "17:45" },
+        { "artist": "Modest Mouse", "stage": "Piedmont", "start": "17:45", "end": "18:45" },
+        { "artist": "Bone Thugs-N-Harmony", "stage": "Ponce de Leon", "start": "17:45", "end": "18:45" },
+        { "artist": "Wu-Tang Clan", "stage": "Peachtree", "start": "18:45", "end": "19:45" },
+        { "artist": "Fcukers", "stage": "Criminal Records", "start": "18:45", "end": "19:45" },
+        { "artist": "LCD Soundsystem", "stage": "Piedmont", "start": "19:45", "end": "21:00" },
+        { "artist": "Knocked Loose", "stage": "Ponce de Leon", "start": "19:45", "end": "20:45" },
+        { "artist": "Gorillaz", "stage": "Peachtree", "start": "21:00", "end": "22:30" }
+      ]
+    }
+  ]
+}
