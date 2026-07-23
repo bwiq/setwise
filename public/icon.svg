@@ -1,0 +1,24 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Setwise">
+  <defs>
+    <linearGradient id="bars" x1="140" y1="150" x2="372" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#e94ec2"/>
+    </linearGradient>
+  </defs>
+
+  <!-- App-tile background: matches the site's theme-color so the icon and the
+       page read as one surface. -->
+  <rect width="512" height="512" rx="112" fill="#0b0b10"/>
+
+  <!-- Equalizer bars — sound and a set-by-set timeline at once. Kept inside the
+       center safe zone so the maskable crop never clips them. -->
+  <g fill="url(#bars)">
+    <rect x="150" y="286" width="34" height="76"  rx="17"/>
+    <rect x="204" y="222" width="34" height="140" rx="17"/>
+    <rect x="258" y="150" width="34" height="212" rx="17"/>
+    <rect x="312" y="256" width="34" height="106" rx="17"/>
+  </g>
+
+  <!-- Baseline the bars stand on — the schedule's ground line. -->
+  <rect x="150" y="372" width="196" height="12" rx="6" fill="#3a3a44"/>
+</svg>
