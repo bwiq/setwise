@@ -194,8 +194,10 @@ export default function App() {
             <section className="panel warnings">
               <h2>Heads up</h2>
               <ul>
-                {result.warnings.map((warning) => (
-                  <li key={warning}>{warning}</li>
+                {result.warnings.map((warning, index) => (
+                  // Index-suffixed: two identical warning strings would otherwise
+                  // collide on the key.
+                  <li key={`${warning}-${index}`}>{warning}</li>
                 ))}
               </ul>
             </section>

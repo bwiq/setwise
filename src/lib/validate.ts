@@ -7,9 +7,9 @@ const IMPLAUSIBLE_SET_MINUTES = 6 * 60
  * Shout about data problems that would otherwise fail silently.
  *
  * These are the mistakes that cost you a set in real life: an artist name
- * misspelled in `crew_prefs.json` simply drops out of that person's options
- * with no error, and a swapped start/end time turns into a set that spans the
- * whole night and swallows the optimizer.
+ * misspelled in a festival's `crewPrefs` simply drops out of that person's
+ * options with no error, and a swapped start/end time turns into a set that
+ * spans the whole night and swallows the optimizer.
  *
  * Warnings only — never throws, never blocks the render.
  */
