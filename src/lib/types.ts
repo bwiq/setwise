@@ -149,8 +149,15 @@ export interface Festival {
   days: FestivalDay[]
 }
 
-/** A festival plus the day of it being planned — the app's whole navigation state. */
+/**
+ * Which festival and day are being planned — the app's whole navigation state.
+ *
+ * Stored as ids, not object references, so that when an edit produces a fresh
+ * festival object the selection still points at the live copy rather than a
+ * stale snapshot. The app resolves the ids against the loaded festivals on each
+ * render.
+ */
 export interface FestivalSelection {
-  festival: Festival
-  day: FestivalDay
+  festivalId: string
+  dayId: string
 }
